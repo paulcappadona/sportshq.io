@@ -37,7 +37,7 @@ Pushing to `main` triggers `.github/workflows/pages.yml`, which builds Jekyll an
 
 The site serves 25 locales. The root `/` is canonical en-US; the other 24 live at `/{locale}/` (e.g. `/fr/`, `/zh-Hant/`).
 
-**Single source of truth:** `_data/locales.yml` — one entry per locale with every translated UI string (`hero_badge`, `nav_features`, `footer_privacy`, etc.) plus metadata (`id`, `hreflang`, `path`, `lang`, `dir`, `screenshot_count`).
+**Single source of truth:** `_data/locales.yml` — one entry per locale with every translated UI string (`hero_badge`, `nav_features`, `footer_privacy`, etc.) plus metadata (`id`, `hreflang`, `path`, `lang`, `dir`).
 
 **⚠️ Liquid `where` filter pitfall:** the canonical English pages have no `page.locale_id` (it's `nil`). Liquid's `where` filter treats a `nil` comparison value as a truthy-check on the field rather than an equality check — so `site.data.locales | where: "id", page.locale_id | first` with `locale_id` unset matches *every* locale entry and `| first` silently returns whichever locale is listed first in the YAML file (currently `ar`), leaking Arabic strings into English pages. **Always guard the assign:**
 ```liquid

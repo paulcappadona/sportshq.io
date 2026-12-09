@@ -24,3 +24,9 @@ safe_group_runs:
 fill_the_last_spot:
   title: "Find a Replacement Player Fast — Fill Every Spot | Sports HQ"
   description: "One player short? Need-one-more alerts, reminders for members who haven't RSVP'd and waitlists help your pickup or league game fill every spot."
+casual_sports_group:
+  title: "Casual Sports Group App — RSVPs & Waitlists | Sports HQ"
+  description: "Run a casual weekly game: recurring sessions, one-tap confirm or decline, player caps, waitlists, push updates and match results. Free on iOS and Android."
+track_rivalries:
+  title: "Head-to-Head Score Tracker for Rivals | Sports HQ"
+  description: "Record match scores in 20+ sports, keep your match history and see head-to-head records against each opponent. Claim the bragging rights."

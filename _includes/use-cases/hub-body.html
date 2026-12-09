@@ -81,6 +81,20 @@
           <p>{{ _loc.uc_card_fill_the_last_spot_desc | default: "Need-one-more alerts, reminders and waitlists to help your game reach its numbers." }}</p>
           <span class="uc-card__link">{{ _loc.uc_read_case | default: "Read the use case →" }}</span>
         </a>
+
+        <a href="{{ _base }}casual-sports-group/" class="uc-card">
+          <div class="uc-card__icon">🤝</div>
+          <h3>{{ _loc.uc_card_casual_sports_group_title | default: "Casual Sports Groups" }}</h3>
+          <p>{{ _loc.uc_card_casual_sports_group_desc | default: "Recurring sessions, one-tap attendance and waitlists for groups where who plays changes weekly." }}</p>
+          <span class="uc-card__link">{{ _loc.uc_read_case | default: "Read the use case →" }}</span>
+        </a>
+
+        <a href="{{ _base }}track-rivalries/" class="uc-card">
+          <div class="uc-card__icon">🏆</div>
+          <h3>{{ _loc.uc_card_track_rivalries_title | default: "Track Rivalries" }}</h3>
+          <p>{{ _loc.uc_card_track_rivalries_desc | default: "Record scores, keep head-to-head records and claim the bragging rights." }}</p>
+          <span class="uc-card__link">{{ _loc.uc_read_case | default: "Read the use case →" }}</span>
+        </a>
       </div>
     </div>
   </section>
@@ -90,7 +104,7 @@
   <!-- ── Structured data ── -->
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"ItemList","name":{{ _loc.nav_use_cases | default: "Use Cases" | jsonify }},"itemListElement":[
-    {% assign _slugs = "run-club,safe-group-runs,venue-owners,office-sports-organizer,social-sports-group,communal-field-community,fill-the-last-spot" | split: "," -%}
+    {% assign _slugs = "run-club,safe-group-runs,venue-owners,office-sports-organizer,social-sports-group,communal-field-community,fill-the-last-spot,casual-sports-group,track-rivalries" | split: "," -%}
     {%- for _s in _slugs -%}{"@type":"ListItem","position":{{ forloop.index }},"url":{{ site.url | append: _base | append: _s | append: "/" | jsonify }}}{% unless forloop.last %},{% endunless %}{%- endfor -%}
   ]}
   </script>

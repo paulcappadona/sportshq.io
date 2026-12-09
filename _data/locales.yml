@@ -1,5 +1,4 @@
 # All 24 non-default locale pages (en-US is served at the root /)
-# screenshot_count: how many 01.png … N.png files exist in assets/screenshots/[id]/
 
 - id: ar
   hreflang: ar
@@ -8,7 +7,6 @@
   dir: rtl
   name: العربية
   flag: "🌐"
-  screenshot_count: 4
   title: "Sports HQ: اعثر على مباريات وفرق جري قريبة منك"
   description: "اعثر على مباريات وأندية جري وفرق قريبة منك: كرة القدم والسلة والبادل والبيكلبول والجري وأكثر من 60 رياضة. املأ كل مكان. العب بأمان أكبر. مجاني على iOS وAndroid."
   keywords: "رياضة, إيجاد لعبة, شريك رياضي, فريق, تطبيق رياضي, بالقرب مني"
@@ -211,6 +209,10 @@
   uc_card_youth_sports_desc: "ملفات ناشئين يديرها الأولياء، وفرق خاصة، وحضور مناسب للأهالي."
   uc_card_fill_the_last_spot_title: "املأ كل مقعد"
   uc_card_fill_the_last_spot_desc: "تنبيهات «نحتاج لاعباً واحداً» وتذكيرات وقوائم انتظار لمساعدة مباراتك على بلوغ عدد لاعبيها."
+  uc_card_casual_sports_group_title: "مجموعات رياضية ودية"
+  uc_card_casual_sports_group_desc: "حصص متكررة، وتأكيد الحضور بلمسة واحدة، وقوائم انتظار لمجموعات يتغير لاعبوها كل أسبوع."
+  uc_card_track_rivalries_title: "تتبّع المنافسات"
+  uc_card_track_rivalries_desc: "سجّل النتائج، واحتفظ بسجل المواجهات المباشرة، واكسب حق التباهي."
 
 - id: de
   hreflang: de
@@ -219,7 +221,6 @@
   dir: ltr
   name: Deutsch
   flag: "🇩🇪"
-  screenshot_count: 4
   title: "Sports HQ: Pickup-Spiele, Lauftreffs & Teams in deiner Nähe"
   description: "Finde Spiele, Lauftreffs und Teams in deiner Nähe: Fußball, Padel, Basketball, Pickleball, Laufen und 60+ Sportarten. Team voll. Sicherer spielen. Gratis."
   keywords: "Sport, Spiel finden, Sportpartner, Mannschaft, Sport App, in der Nähe, Pickup Sport"
@@ -422,6 +423,10 @@
   uc_card_youth_sports_desc: "Von Erziehungsberechtigten verwaltete Juniorenprofile, private Teams und elternfreundliche Anwesenheit."
   uc_card_fill_the_last_spot_title: "Jeden Platz füllen"
   uc_card_fill_the_last_spot_desc: "„Noch ein Spieler gesucht“-Alarme, Erinnerungen und Wartelisten, damit dein Spiel leichter auf seine Spielerzahl kommt."
+  uc_card_casual_sports_group_title: "Lockere Sportgruppen"
+  uc_card_casual_sports_group_desc: "Wiederkehrende Termine, Zusage mit einem Tipp und Wartelisten für Gruppen, in denen jede Woche andere spielen."
+  uc_card_track_rivalries_title: "Rivalitäten verfolgen"
+  uc_card_track_rivalries_desc: "Ergebnisse erfassen, Direktvergleiche führen und dir das Recht zum Angeben holen."
 
 - id: el
   hreflang: el
@@ -430,7 +435,6 @@
   dir: ltr
   name: Ελληνικά
   flag: "🇬🇷"
-  screenshot_count: 4
   title: "Sports HQ: Παιχνίδια, ομάδες και running clubs κοντά σου"
   description: "Βρες παιχνίδια, ομάδες και running clubs κοντά σου: ποδόσφαιρο, μπάσκετ, πάντελ, βόλεϊ, τρέξιμο και 60+ αθλήματα. Γέμισε θέσεις. Δωρεάν σε iOS και Android."
   keywords: "άθλημα, εύρεση παιχνιδιού, αθλητικός εταίρος, ομάδα, αθλητική εφαρμογή, κοντά μου"
@@ -633,6 +637,10 @@
   uc_card_youth_sports_desc: "Προφίλ νέων υπό τη διαχείριση κηδεμόνων, ιδιωτικές ομάδες και παρουσίες φιλικές προς τους γονείς."
   uc_card_fill_the_last_spot_title: "Γέμισε κάθε θέση"
   uc_card_fill_the_last_spot_desc: "Ειδοποιήσεις «χρειάζεται ένας ακόμα», υπενθυμίσεις και λίστες αναμονής για να βοηθήσουν το παιχνίδι σου να συμπληρώνει τον αριθμό παικτών."
+  uc_card_casual_sports_group_title: "Χαλαρές αθλητικές παρέες"
+  uc_card_casual_sports_group_desc: "Επαναλαμβανόμενες συναντήσεις, παρουσία με ένα άγγιγμα και λίστες αναμονής για ομάδες όπου οι παίκτες αλλάζουν κάθε εβδομάδα."
+  uc_card_track_rivalries_title: "Παρακολούθησε κόντρες"
+  uc_card_track_rivalries_desc: "Κατέγραψε σκορ, κράτα τις μονομαχίες και κέρδισε το δικαίωμα να καυχιέσαι."
 
 - id: en-AU
   hreflang: en-AU
@@ -641,7 +649,6 @@
   dir: ltr
   name: English (AU)
   flag: "🇦🇺"
-  screenshot_count: 4
   title: "Sports HQ Australia: Find Pickup Games, Run Clubs & Teams Near You"
   description: "Find pickup games, run clubs and teams near you in Australia: soccer, pickleball, padel, cricket and 60+ sports. Fill every spot. Free on iOS and Android."
   keywords: "find pickup game near me, sports community app, find sports partner, join sports team, Australia, local sport, pickup basketball, pickup soccer"
@@ -671,7 +678,6 @@
   dir: ltr
   name: English (CA)
   flag: "🇨🇦"
-  screenshot_count: 4
   title: "Sports HQ Canada: Find Pickup Games, Run Clubs & Teams Near You"
   description: "Find pickup games, run clubs and teams near you in Canada: hockey, soccer, pickleball, basketball and 60+ sports. Fill every spot. Free on iOS and Android."
   keywords: "find pickup game near me, sports community app, find sports partner, join sports team, Canada, local sport, pickup basketball, pickup soccer"
@@ -701,7 +707,6 @@
   dir: ltr
   name: English (UK)
   flag: "🇬🇧"
-  screenshot_count: 4
   title: "Sports HQ UK: Find Pickup Games, Run Clubs & Teams Near You"
   description: "Find pickup games, run clubs and teams near you in the UK: five-a-side, netball, padel, pickleball and 60+ sports. Fill every spot. Free on iOS and Android."
   keywords: "find pickup game near me, sports community app, find sports partner, join sports team, UK, local sport, five-a-side, pickup football, pickup basketball"
@@ -731,7 +736,6 @@
   dir: ltr
   name: English (IN)
   flag: "🇮🇳"
-  screenshot_count: 4
   title: "Sports HQ India: Find Pickup Games, Run Clubs & Teams Near You"
   description: "Find pickup games, run clubs and teams near you in India: cricket, badminton, football, pickleball, padel and 60+ sports. Free on iOS and Android."
   keywords: "find sports near me, sports community app, find sports partner, join sports team, India, cricket, badminton, pickup sport app"
@@ -761,7 +765,6 @@
   dir: ltr
   name: English (SG)
   flag: "🇸🇬"
-  screenshot_count: 4
   title: "Sports HQ Singapore: Find Pickup Games, Run Clubs & Teams Near You"
   description: "Find pickup games, run clubs and teams near you in Singapore: badminton, football, pickleball, padel, running and 60+ sports. Free on iOS and Android."
   keywords: "find sports near me, sports app Singapore, find sports partner, join sports team, Singapore, pickup sport, badminton, basketball"
@@ -791,7 +794,6 @@
   dir: ltr
   name: Español
   flag: "🇪🇸"
-  screenshot_count: 4
   title: "Sports HQ: Encuentra partidos, clubes de running y equipos"
   description: "Encuentra partidos, clubes de running y equipos cerca: fútbol, pádel, pickleball y 60+ deportes. Cubre huecos. Juega seguro. Gratis en iOS y Android."
   keywords: "deporte, encontrar juego cerca de mí, compañero deportivo, equipo, aplicación deportiva, juego improvisado, deporte cerca"
@@ -994,6 +996,10 @@
   uc_card_youth_sports_desc: "Perfiles juveniles gestionados por tutores, equipos privados y asistencia pensada para padres."
   uc_card_fill_the_last_spot_title: "Completa todas las plazas"
   uc_card_fill_the_last_spot_desc: "Alertas de «falta uno», recordatorios y listas de espera para ayudar a que tu partido llegue al número de jugadores."
+  uc_card_casual_sports_group_title: "Grupos deportivos informales"
+  uc_card_casual_sports_group_desc: "Sesiones recurrentes, asistencia con un toque y listas de espera para grupos en los que quien juega cambia cada semana."
+  uc_card_track_rivalries_title: "Sigue tus rivalidades"
+  uc_card_track_rivalries_desc: "Registra marcadores, lleva el cara a cara y gánate el derecho a presumir."
 
 - id: es-419
   hreflang: es-419
@@ -1002,7 +1008,6 @@
   dir: ltr
   name: Español (Latinoamérica)
   flag: "🌎"
-  screenshot_count: 4
   title: "Sports HQ: Encuentra partidos, clubes de running y equipos"
   description: "Encuentra partidos, clubes de running y equipos cerca: fútbol, pádel, baloncesto, pickleball y 60+ deportes. Llena cada lugar. Juega seguro. Gratis."
   keywords: "deporte, encontrar juego cerca de mí, compañero deportivo, equipo, app deportiva, juego improvisado, América Latina"
@@ -1205,6 +1210,10 @@
   uc_card_youth_sports_desc: "Perfiles juveniles gestionados por tutores, equipos privados y asistencia pensada para padres."
   uc_card_fill_the_last_spot_title: "Completa todas las plazas"
   uc_card_fill_the_last_spot_desc: "Alertas de «falta uno», recordatorios y listas de espera para ayudar a que tu partido llegue al número de jugadores."
+  uc_card_casual_sports_group_title: "Grupos deportivos informales"
+  uc_card_casual_sports_group_desc: "Sesiones recurrentes, asistencia con un toque y listas de espera para grupos en los que quien juega cambia cada semana."
+  uc_card_track_rivalries_title: "Sigue tus rivalidades"
+  uc_card_track_rivalries_desc: "Registra marcadores, lleva el cara a cara y gánate el derecho a presumir."
 
 - id: es-MX
   hreflang: es-MX
@@ -1213,7 +1222,6 @@
   dir: ltr
   name: Español (México)
   flag: "🇲🇽"
-  screenshot_count: 4
   title: "Sports HQ: Encuentra partidos, clubes de running y equipos"
   description: "Encuentra partidos, clubes de running y equipos cerca: fútbol, pádel, baloncesto, pickleball y 60+ deportes. Llena cada lugar. Juega seguro. Gratis."
   keywords: "deporte, encontrar juego cerca de mí, compañero deportivo, equipo, app deportiva, juego improvisado, México"
@@ -1416,6 +1424,10 @@
   uc_card_youth_sports_desc: "Perfiles juveniles gestionados por tutores, equipos privados y asistencia pensada para padres."
   uc_card_fill_the_last_spot_title: "Completa todas las plazas"
   uc_card_fill_the_last_spot_desc: "Alertas de «falta uno», recordatorios y listas de espera para ayudar a que tu partido llegue al número de jugadores."
+  uc_card_casual_sports_group_title: "Grupos deportivos informales"
+  uc_card_casual_sports_group_desc: "Sesiones recurrentes, asistencia con un toque y listas de espera para grupos en los que quien juega cambia cada semana."
+  uc_card_track_rivalries_title: "Sigue tus rivalidades"
+  uc_card_track_rivalries_desc: "Registra marcadores, lleva el cara a cara y gánate el derecho a presumir."
 
 - id: fr
   hreflang: fr
@@ -1424,7 +1436,6 @@
   dir: ltr
   name: Français
   flag: "🇫🇷"
-  screenshot_count: 4
   title: "Sports HQ : trouvez matchs, clubs de running et équipes"
   description: "Trouvez matchs, clubs de running et équipes près de vous : foot, basket, padel, pickleball et 60+ sports. Complétez l'équipe. Gratuit sur iOS et Android."
   keywords: "sport, trouver un match, partenaire sportif, équipe, application sport, près de moi, sport improvisé"
@@ -1627,6 +1638,10 @@
   uc_card_youth_sports_desc: "Profils de jeunes gérés par les tuteurs, équipes privées et présences simples pour les parents."
   uc_card_fill_the_last_spot_title: "Remplissez chaque place"
   uc_card_fill_the_last_spot_desc: "Alertes « il manque un joueur », rappels et listes d'attente pour aider votre match à atteindre son effectif."
+  uc_card_casual_sports_group_title: "Groupes sportifs entre amis"
+  uc_card_casual_sports_group_desc: "Séances récurrentes, présence en un geste et listes d'attente pour les groupes dont les joueurs changent chaque semaine."
+  uc_card_track_rivalries_title: "Suivez vos rivalités"
+  uc_card_track_rivalries_desc: "Enregistrez les scores, suivez vos face-à-face et gagnez le droit de vous vanter."
 
 - id: hi
   hreflang: hi
@@ -1635,7 +1650,6 @@
   dir: ltr
   name: हिन्दी
   flag: "🇮🇳"
-  screenshot_count: 4
   title: "Sports HQ: अपने पास गेम, रनिंग क्लब और टीम खोजें"
   description: "अपने पास क्रिकेट, फुटबॉल, बैडमिंटन, पिकलबॉल, पैडल और रनिंग के गेम, क्लब और टीमें खोजें। हर जगह भरें। सुरक्षित खेलें। iOS और Android पर मुफ़्त।"
   keywords: "खेल, गेम खोजें, खेल साथी, टीम, स्पोर्ट्स ऐप, पास में, पिकअप गेम"
@@ -1838,6 +1852,10 @@
   uc_card_youth_sports_desc: "अभिभावकों द्वारा प्रबंधित जूनियर प्रोफ़ाइल, निजी टीमें और माता-पिता के अनुकूल उपस्थिति।"
   uc_card_fill_the_last_spot_title: "हर जगह भरें"
   uc_card_fill_the_last_spot_desc: "\"एक और खिलाड़ी चाहिए\" अलर्ट, रिमाइंडर और वेटलिस्ट ताकि आपके खेल को ज़रूरी खिलाड़ी जुटाने में मदद मिले।"
+  uc_card_casual_sports_group_title: "कैज़ुअल स्पोर्ट्स ग्रुप"
+  uc_card_casual_sports_group_desc: "ऐसे ग्रुप के लिए रिकरिंग सेशन, एक टैप में अटेंडेंस और वेटलिस्ट, जहाँ हर हफ़्ते खेलने वाले बदलते हैं।"
+  uc_card_track_rivalries_title: "मुकाबलों का हिसाब रखें"
+  uc_card_track_rivalries_desc: "स्कोर दर्ज करें, आमने-सामने का रिकॉर्ड रखें और शेखी बघारने का हक़ पाएँ।"
 
 - id: id
   hreflang: id
@@ -1846,7 +1864,6 @@
   dir: ltr
   name: Indonesia
   flag: "🇮🇩"
-  screenshot_count: 4
   title: "Sports HQ: Cari Mabar, Komunitas Lari & Tim di Dekatmu"
   description: "Cari mabar, komunitas lari, dan tim di dekatmu: futsal, sepak bola, basket, badminton, padel, lari, dan 60+ olahraga. Isi tiap slot. Gratis di iOS dan Android."
   keywords: "olahraga, cari pertandingan, mitra olahraga, tim, aplikasi olahraga, dekat sini, pickup game"
@@ -2049,6 +2066,10 @@
   uc_card_youth_sports_desc: "Profil junior yang dikelola wali, tim privat, dan kehadiran yang ramah orang tua."
   uc_card_fill_the_last_spot_title: "Penuhi setiap slot"
   uc_card_fill_the_last_spot_desc: "Peringatan \"butuh satu lagi\", pengingat, dan daftar tunggu untuk membantu pertandingan Anda mencapai jumlah pemainnya."
+  uc_card_casual_sports_group_title: "Grup Olahraga Santai"
+  uc_card_casual_sports_group_desc: "Sesi rutin, kehadiran sekali ketuk, dan daftar tunggu untuk grup yang pemainnya berganti tiap minggu."
+  uc_card_track_rivalries_title: "Pantau Rivalitas"
+  uc_card_track_rivalries_desc: "Catat skor, simpan rekor head to head, dan raih hak untuk menyombong."
 
 - id: it
   hreflang: it
@@ -2057,7 +2078,6 @@
   dir: ltr
   name: Italiano
   flag: "🇮🇹"
-  screenshot_count: 4
   title: "Sports HQ: trova partite, running club e squadre vicino a te"
   description: "Trova partite, running club e squadre vicino a te: calcio, basket, padel, pickleball, corsa e oltre 60 sport. Squadra completa. Gratis su iOS e Android."
   keywords: "sport, trovare gioco vicino a me, compagno sportivo, squadra, app sportiva, partita improvvisata"
@@ -2260,6 +2280,10 @@
   uc_card_youth_sports_desc: "Profili giovanili gestiti dai tutori, squadre private e presenze a misura di genitore."
   uc_card_fill_the_last_spot_title: "Riempi ogni posto"
   uc_card_fill_the_last_spot_desc: "Avvisi «ne manca uno», promemoria e liste d'attesa per aiutare la tua partita a raggiungere il numero giusto."
+  uc_card_casual_sports_group_title: "Gruppi sportivi tra amici"
+  uc_card_casual_sports_group_desc: "Sessioni ricorrenti, presenza con un tocco e liste d'attesa per gruppi in cui chi gioca cambia ogni settimana."
+  uc_card_track_rivalries_title: "Segui le tue rivalità"
+  uc_card_track_rivalries_desc: "Registra i punteggi, tieni il conto degli scontri diretti e guadagnati il diritto di vantarti."
 
 - id: ja
   hreflang: ja
@@ -2268,7 +2292,6 @@
   dir: ltr
   name: 日本語
   flag: "🇯🇵"
-  screenshot_count: 4
   title: "Sports HQ：近くの試合・ランクラブ・チーム探し"
   description: "近くの試合、ランクラブ、チームが見つかる。フットサル、サッカー、ピックルボール、パデルなど60以上。空きを埋めて、より安全に遊ぶ。iOS/Android無料。"
   keywords: "スポーツ, ゲーム探し, スポーツパートナー, チーム, スポーツアプリ, 近く, ピックアップ"
@@ -2471,6 +2494,10 @@
   uc_card_youth_sports_desc: "保護者が管理するジュニアのプロフィール、非公開チーム、保護者に優しい出欠管理。"
   uc_card_fill_the_last_spot_title: "すべての枠を埋めよう"
   uc_card_fill_the_last_spot_desc: "「あと1人」通知、リマインダー、キャンセル待ちで、試合が必要な人数に届くようサポートします。"
+  uc_card_casual_sports_group_title: "気軽なスポーツ仲間"
+  uc_card_casual_sports_group_desc: "毎週メンバーが変わるグループ向けの定期セッション、ワンタップ出欠、キャンセル待ち。"
+  uc_card_track_rivalries_title: "ライバル対決を記録"
+  uc_card_track_rivalries_desc: "スコアを記録し、直接対決の成績を残して、自慢する権利を手に入れましょう。"
 
 - id: ko
   hreflang: ko
@@ -2479,7 +2506,6 @@
   dir: ltr
   name: 한국어
   flag: "🇰🇷"
-  screenshot_count: 4
   title: "Sports HQ: 내 주변 경기·러닝크루·팀 찾기"
   description: "내 주변 풋살·축구·농구·피클볼 경기와 러닝크루, 팀 찾기. 60가지 이상 스포츠. 빈자리를 채우고 안전하게. iOS·Android 무료."
   keywords: "스포츠, 게임 찾기, 스포츠 파트너, 팀, 스포츠 앱, 근처, 픽업 게임"
@@ -2682,6 +2708,10 @@
   uc_card_youth_sports_desc: "보호자가 관리하는 유소년 프로필, 비공개 팀, 학부모 친화적인 출석 관리."
   uc_card_fill_the_last_spot_title: "빈자리를 모두 채우세요"
   uc_card_fill_the_last_spot_desc: "'한 명 더 필요' 알림, 리마인더, 대기자 명단으로 경기가 필요한 인원을 채우도록 도와줍니다."
+  uc_card_casual_sports_group_title: "가벼운 운동 모임"
+  uc_card_casual_sports_group_desc: "매주 참가자가 바뀌는 모임을 위한 정기 세션, 한 번의 탭 출석 확인, 대기자 명단."
+  uc_card_track_rivalries_title: "라이벌 전적 기록"
+  uc_card_track_rivalries_desc: "점수를 기록하고 상대 전적을 남겨 자랑할 권리를 차지하세요."
 
 - id: nl
   hreflang: nl
@@ -2690,7 +2720,6 @@
   dir: ltr
   name: Nederlands
   flag: "🇳🇱"
-  screenshot_count: 4
   title: "Sports HQ: wedstrijden, runclubs en teams bij jou in de buurt"
   description: "Vind wedstrijden, runclubs en teams: voetbal, basketbal, padel, pickleball, volleybal, hardlopen en 60+ sporten. Vul elk plekje. Gratis op iOS en Android."
   keywords: "sport, spel vinden bij mij in de buurt, sportpartner, team, sport app, pickup sport"
@@ -2893,6 +2922,10 @@
   uc_card_youth_sports_desc: "Door voogden beheerde jeugdprofielen, privéteams en ouderproof aanwezigheid."
   uc_card_fill_the_last_spot_title: "Vul elke plek"
   uc_card_fill_the_last_spot_desc: "‘Nog één speler nodig’-meldingen, herinneringen en wachtlijsten om je wedstrijd te helpen aan het juiste aantal spelers."
+  uc_card_casual_sports_group_title: "Vrijblijvende sportgroepen"
+  uc_card_casual_sports_group_desc: "Terugkerende sessies, aan- of afmelden met één tik en wachtlijsten voor groepen waar elke week anderen spelen."
+  uc_card_track_rivalries_title: "Houd rivaliteiten bij"
+  uc_card_track_rivalries_desc: "Leg scores vast, houd onderlinge resultaten bij en verdien het recht om op te scheppen."
 
 - id: pt-BR
   hreflang: pt-BR
@@ -2901,7 +2934,6 @@
   dir: ltr
   name: Português (BR)
   flag: "🇧🇷"
-  screenshot_count: 4
   title: "Sports HQ: rachas, grupos de corrida e times perto de você"
   description: "Ache rachas, grupos de corrida e times perto de você: futebol, futsal, basquete, vôlei, padel e 60+ esportes. Complete o time. Grátis no iOS e Android."
   keywords: "esporte, encontrar jogo perto de mim, parceiro esportivo, time, aplicativo esportivo, pelada, futebol, basquete"
@@ -3104,6 +3136,10 @@
   uc_card_youth_sports_desc: "Perfis infantojuvenis geridos por responsáveis, times privados e presença pensada para os pais."
   uc_card_fill_the_last_spot_title: "Complete todas as vagas"
   uc_card_fill_the_last_spot_desc: "Alertas de \"falta um\", lembretes e listas de espera para ajudar o seu jogo a fechar o número de jogadores."
+  uc_card_casual_sports_group_title: "Grupos esportivos informais"
+  uc_card_casual_sports_group_desc: "Sessões recorrentes, presença com um toque e listas de espera para grupos em que quem joga muda a cada semana."
+  uc_card_track_rivalries_title: "Acompanhe rivalidades"
+  uc_card_track_rivalries_desc: "Registre placares, guarde o confronto direto e conquiste o direito de se gabar."
 
 - id: pt-PT
   hreflang: pt-PT
@@ -3112,7 +3148,6 @@
   dir: ltr
   name: Português (PT)
   flag: "🇵🇹"
-  screenshot_count: 4
   title: "Sports HQ: jogos, clubes de corrida e equipas perto de ti"
   description: "Encontra jogos, clubes de corrida e equipas perto de ti: futebol, futsal, basquetebol, voleibol, padel e 60+ desportos. Preenche vagas. Grátis no iOS e Android."
   keywords: "desporto, encontrar jogo perto de mim, parceiro desportivo, equipa, aplicação desportiva, futebol de rua"
@@ -3315,6 +3350,10 @@
   uc_card_youth_sports_desc: "Perfis juvenis geridos por encarregados, equipas privadas e presenças pensadas para os pais."
   uc_card_fill_the_last_spot_title: "Preenche todas as vagas"
   uc_card_fill_the_last_spot_desc: "Alertas de «falta um», lembretes e listas de espera para ajudar o teu jogo a atingir o número de jogadores."
+  uc_card_casual_sports_group_title: "Grupos desportivos informais"
+  uc_card_casual_sports_group_desc: "Sessões recorrentes, presença com um toque e listas de espera para grupos em que quem joga muda todas as semanas."
+  uc_card_track_rivalries_title: "Acompanha rivalidades"
+  uc_card_track_rivalries_desc: "Regista resultados, guarda o confronto direto e conquista o direito de te gabares."
 
 - id: ru
   hreflang: ru
@@ -3323,7 +3362,6 @@
   dir: ltr
   name: Русский
   flag: "🇷🇺"
-  screenshot_count: 4
   title: "Sports HQ: игры, беговые клубы и команды рядом с вами"
   description: "Находите игры, беговые клубы и команды рядом: футбол, баскетбол, волейбол, падел и 60+ видов спорта. Закрой состав. Играй безопасно. Бесплатно на iOS и Android."
   keywords: "спорт, найти игру рядом, спортивный партнёр, команда, спортивное приложение, пикап игра"
@@ -3526,6 +3564,10 @@
   uc_card_youth_sports_desc: "Детские профили под управлением опекунов, закрытые команды и удобная для родителей посещаемость."
   uc_card_fill_the_last_spot_title: "Заполните каждое место"
   uc_card_fill_the_last_spot_desc: "Оповещения «нужен ещё один», напоминания и списки ожидания, которые помогают вашей игре набрать нужный состав."
+  uc_card_casual_sports_group_title: "Любительские спортивные компании"
+  uc_card_casual_sports_group_desc: "Регулярные тренировки, отметка участия одним касанием и списки ожидания для групп, где состав меняется каждую неделю."
+  uc_card_track_rivalries_title: "Следите за соперничеством"
+  uc_card_track_rivalries_desc: "Записывайте счёт, ведите статистику личных встреч и заслужите право похвастаться."
 
 - id: sv
   hreflang: sv
@@ -3534,7 +3576,6 @@
   dir: ltr
   name: Svenska
   flag: "🇸🇪"
-  screenshot_count: 4
   title: "Sports HQ: hitta matcher, löpargrupper och lag nära dig"
   description: "Hitta matcher, löpargrupper och lag nära dig: fotboll, padel, basket, pickleball och 60+ sporter. Fyll laget. Spela tryggare. Gratis på iOS och Android."
   keywords: "sport, hitta spel nära mig, sportpartner, lag, sportapp, pickup sport"
@@ -3737,6 +3778,10 @@
   uc_card_youth_sports_desc: "Ungdomsprofiler hanterade av vårdnadshavare, privata lag och föräldravänlig närvaro."
   uc_card_fill_the_last_spot_title: "Fyll varje plats"
   uc_card_fill_the_last_spot_desc: "Aviseringar om \"en till behövs\", påminnelser och väntelistor som hjälper din match att få ihop rätt antal spelare."
+  uc_card_casual_sports_group_title: "Avslappnade idrottsgäng"
+  uc_card_casual_sports_group_desc: "Återkommande pass, närvaro med ett tryck och väntelistor för grupper där deltagarna byts från vecka till vecka."
+  uc_card_track_rivalries_title: "Följ rivaliteter"
+  uc_card_track_rivalries_desc: "Registrera resultat, håll koll på inbördes möten och vinn rätten att skryta."
 
 - id: zh-HK
   hreflang: zh-HK
@@ -3745,7 +3790,6 @@
   dir: ltr
   name: 繁體中文 (HK)
   flag: "🇭🇰"
-  screenshot_count: 4
   title: "Sports HQ：附近約球、跑團與球隊"
   description: "找附近的比賽、跑團和球隊：足球、籃球、羽球、匹克球、跑步等60+項運動。補齊人數，更安全地運動。iOS與Android免費。"
   keywords: "運動, 尋找遊戲, 運動夥伴, 隊伍, 運動應用程式, 附近, 即興比賽"
@@ -3948,6 +3992,10 @@
   uc_card_youth_sports_desc: "由監護人管理的青少年檔案、私人球隊，以及對家長友善的出席管理。"
   uc_card_fill_the_last_spot_title: "補滿每個名額"
   uc_card_fill_the_last_spot_desc: "「再缺一人」提醒、通知與候補名單，協助你的比賽湊齊所需人數。"
+  uc_card_casual_sports_group_title: "休閒運動群組"
+  uc_card_casual_sports_group_desc: "為每週參與者都在變動的群組提供定期場次、一鍵出席確認和候補名單。"
+  uc_card_track_rivalries_title: "記錄對手較量"
+  uc_card_track_rivalries_desc: "記錄比分，保存交手紀錄，贏得炫耀的本錢。"
 
 - id: zh-Hant
   hreflang: zh-TW
@@ -3956,7 +4004,6 @@
   dir: ltr
   name: 繁體中文 (TW)
   flag: "🇹🇼"
-  screenshot_count: 4
   title: "Sports HQ：附近約球、跑團與球隊"
   description: "找附近的比賽、跑團和球隊：足球、籃球、羽球、匹克球、跑步等60+項運動。補齊人數，更安全地運動。iOS與Android免費。"
   keywords: "運動, 找遊戲, 運動夥伴, 隊伍, 運動App, 附近, 即興運動"
@@ -4159,6 +4206,10 @@
   uc_card_youth_sports_desc: "由監護人管理的青少年檔案、私人球隊，以及對家長友善的出席管理。"
   uc_card_fill_the_last_spot_title: "補滿每個名額"
   uc_card_fill_the_last_spot_desc: "「再缺一人」提醒、通知與候補名單，協助你的比賽湊齊所需人數。"
+  uc_card_casual_sports_group_title: "休閒運動群組"
+  uc_card_casual_sports_group_desc: "為每週參與者都在變動的群組提供定期場次、一鍵出席確認和候補名單。"
+  uc_card_track_rivalries_title: "記錄對手較量"
+  uc_card_track_rivalries_desc: "記錄比分，保存交手紀錄，贏得炫耀的本錢。"
 
 - id: zh-Hans
   hreflang: zh-Hans
@@ -4167,7 +4218,6 @@
   dir: ltr
   name: 简体中文
   flag: "🇨🇳"
-  screenshot_count: 4
   title: "Sports HQ：附近约球、跑团与球队"
   description: "附近找比赛、跑团和球队：足球、篮球、羽毛球、匹克球、跑步等60+项运动。补齐人数，更安全地运动。iOS和Android免费。"
   keywords: "运动, 寻找游戏, 运动伙伴, 团队, 运动应用, 附近, 即兴运动"
@@ -4370,3 +4420,7 @@
   uc_card_youth_sports_desc: "由监护人管理的青少年资料、私密球队，以及对家长友好的出勤管理。"
   uc_card_fill_the_last_spot_title: "补满每一个名额"
   uc_card_fill_the_last_spot_desc: "“再缺一人”提醒、通知和候补名单，帮助你的比赛凑齐所需人数。"
+  uc_card_casual_sports_group_title: "休闲运动群组"
+  uc_card_casual_sports_group_desc: "为每周参与者都在变化的群组提供定期场次、一键出席确认和候补名单。"
+  uc_card_track_rivalries_title: "记录对手较量"
+  uc_card_track_rivalries_desc: "记录比分，留存交手记录，赢得炫耀的资本。"
