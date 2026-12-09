@@ -1,0 +1,220 @@
+{%- if page.locale_id -%}{%- assign _loc = site.data.locales | where: "id", page.locale_id | first -%}{%- assign uc = site.data.use_cases | where: "id", page.locale_id | first -%}{%- endif -%}
+{%- assign cg = uc.casual_sports_group -%}
+{%- assign _shots = page.locale_id | default: "en-US" -%}
+{%- if page.locale_id -%}{%- assign _base = "/" | append: page.locale_id | append: "/use-cases/" -%}{%- else -%}{%- assign _base = "/use-cases/" -%}{%- endif -%}
+{%- assign _home = _loc.path | default: "/" -%}
+{%- assign _crumb = _loc.uc_card_casual_sports_group_title | default: "Casual Sports Groups" -%}
+{%- assign _home_label = _loc.ad_breadcrumb_home | default: "Home" -%}
+{%- assign _uc_label = _loc.nav_use_cases | default: "Use Cases" -%}
+{%- assign _f1q = cg.faq1_q | default: "What if different people turn up every week?" -%}
+{%- assign _f1a = cg.faq1_a | default: "That is what it is built for. Each session has its own confirm or decline list, so members answer for the sessions they can make without leaving the group when they miss one." -%}
+{%- assign _f2q = cg.faq2_q | default: "How does the waitlist work?" -%}
+{%- assign _f2a = cg.faq2_a | default: "Set a maximum number of players. Once a session is full, anyone else who confirms joins the waitlist. When a confirmed player drops out, the next person on the waitlist is moved up and notified." -%}
+{%- assign _f3q = cg.faq3_q | default: "Can the app remind people to confirm?" -%}
+{%- assign _f3a = cg.faq3_a | default: "Yes. Switch on reminders in your event's activity alerts and members who haven't responded get a push notification. Admins can also select pending members and send a reminder by hand." -%}
+{%- assign _f4q = cg.faq4_q | default: "Who records the match results?" -%}
+{%- assign _f4a = cg.faq4_a | default: "Activity admins. They can record results while a session is in progress and for 7 days after it completes, in more than 20 sports." -%}
+
+  <!-- ── HERO ── -->
+  <section class="uc-hero">
+    <div class="container uc-hero__inner">
+      <div class="uc-hero__copy">
+        <div class="uc-hero__breadcrumb"><a href="{{ _home }}">{{ _home_label }}</a><span>›</span><a href="{{ _base }}">{{ _uc_label }}</a><span>›</span>{{ _crumb }}</div>
+        <div class="uc-hero__badge">{{ cg.badge | default: "For Casual Social Sports Crews" }}</div>
+        <h1 class="uc-hero__title">{{ cg.title | default: "Come When You Can. <span>Still Know Who's In.</span>" }}</h1>
+        <p class="uc-hero__sub">{{ cg.sub | default: "Your regular session doesn't need a fixed team. Sports HQ sets up the recurring game, lets players confirm or decline week to week, keeps a waitlist when it's full and records the results for lasting bragging rights." }}</p>
+        <div class="uc-hero__ctas">
+          <a href="#download" class="btn btn--lime btn--lg">{{ _loc.cta_download | default: "Download Free" }}</a>
+          <a href="#how" class="btn btn--outline-light btn--lg">{{ _loc.uc_cta_how | default: "See How It Works" }}</a>
+        </div>
+      </div>
+      <div class="uc-hero__visual">
+        <img src="/assets/screenshots/{{ _shots }}/casual-sports-group/01.webp" alt="{{ cg.alt1 | default: "Sports HQ event details screen with upcoming sessions and confirm or decline buttons" }}" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WHO THIS IS FOR ── -->
+  <section class="uc-intro">
+    <div class="container">
+      <div class="uc-intro__card">
+        <div class="uc-intro__icon">🤝</div>
+        <p><strong>{{ _loc.uc_intro_lead | default: "This is for you if:" }}</strong> {{ cg.intro | default: "you run a social game where attendance is best effort — a weeknight five-a-side, a Saturday doubles group, a lunchtime basketball run — and who can make it changes from one session to the next." }}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FEATURE ROWS ── -->
+  <section class="uc-rows" id="how">
+    <div class="container">
+
+      <div class="uc-row">
+        <div class="uc-row__copy">
+          <div class="section-tag">{{ cg.row1_tag | default: "Recurring Sessions" }}</div>
+          <h2 class="section-title">{{ cg.row1_title | default: "Set it up once, play every week" }}</h2>
+          <p>{{ cg.row1_body | default: "Create the event with its day, time and venue, and upcoming sessions are scheduled for you. Add a one-off session by hand whenever the group fancies an extra game." }}</p>
+          <ul class="feature-list">
+            <li>{{ cg.row1_li1 | default: "Weekly recurring schedule or manually added sessions" }}</li>
+            <li>{{ cg.row1_li2 | default: "Each session has its own attendance list" }}</li>
+            <li>{{ cg.row1_li3 | default: "Share a link or QR code so new players can join" }}</li>
+          </ul>
+        </div>
+        <div class="uc-row__visual uc-row__visual--wide">
+          <img src="/assets/screenshots/{{ _shots }}/casual-sports-group/02.webp" alt="{{ cg.alt2 | default: "Sports HQ event details and recurring schedule screens" }}" loading="lazy">
+        </div>
+      </div>
+
+      <div class="uc-row uc-row--reverse">
+        <div class="uc-row__visual">
+          <img src="/assets/screenshots/{{ _shots }}/casual-sports-group/03.webp" alt="{{ cg.alt3 | default: "Sports HQ activity members list with pending players selected and a Send Reminder button" }}" loading="lazy">
+        </div>
+        <div class="uc-row__copy">
+          <div class="section-tag">{{ cg.row2_tag | default: "Easy Attendance" }}</div>
+          <h2 class="section-title">{{ cg.row2_title | default: "Confirm or decline in one tap" }}</h2>
+          <p>{{ cg.row2_body | default: "Availability changes week to week, so nobody is assumed to be coming. Players confirm or decline each session and everyone sees the live headcount." }}</p>
+          <ul class="feature-list">
+            <li>{{ cg.row2_li1 | default: "See who's confirmed, declined and yet to answer" }}</li>
+            <li>{{ cg.row2_li2 | default: "Switch on reminders for members who haven't responded" }}</li>
+            <li>{{ cg.row2_li3 | default: "Admins can nudge selected pending players" }}</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="uc-row">
+        <div class="uc-row__copy">
+          <div class="section-tag">{{ cg.row3_tag | default: "Caps &amp; Waitlists" }}</div>
+          <h2 class="section-title">{{ cg.row3_title | default: "A full game, never an overfull one" }}</h2>
+          <p>{{ cg.row3_body | default: "Cap confirmed players to fit your court or pitch. Extra players queue on the waitlist and move up when someone drops out." }}</p>
+          <ol class="uc-steps">
+            <li>
+              <span class="uc-step__num">1</span>
+              <div class="uc-step__body"><strong>{{ cg.row3_step1_title | default: "Set the maximum" }}</strong><p>{{ cg.row3_step1_body | default: "Choose how many confirmed players a session takes." }}</p></div>
+            </li>
+            <li>
+              <span class="uc-step__num">2</span>
+              <div class="uc-step__body"><strong>{{ cg.row3_step2_title | default: "Extras join the waitlist" }}</strong><p>{{ cg.row3_step2_body | default: "Late confirmations are queued, not turned away." }}</p></div>
+            </li>
+            <li>
+              <span class="uc-step__num">3</span>
+              <div class="uc-step__body"><strong>{{ cg.row3_step3_title | default: "The next player moves up" }}</strong><p>{{ cg.row3_step3_body | default: "They get a push notification that they're confirmed." }}</p></div>
+            </li>
+          </ol>
+        </div>
+        <div class="uc-row__visual uc-row__visual--wide">
+          <img src="/assets/screenshots/{{ _shots }}/casual-sports-group/04.webp" alt="{{ cg.alt4 | default: "Sports HQ activity members with a waitlist, beside a player profile" }}" loading="lazy">
+        </div>
+      </div>
+
+      <div class="uc-row uc-row--reverse">
+        <div class="uc-row__visual">
+          <img src="/assets/screenshots/{{ _shots }}/casual-sports-group/05.webp" alt="{{ cg.alt5 | default: "Sports HQ activity alerts settings for players needed, replacements and reminders" }}" loading="lazy">
+        </div>
+        <div class="uc-row__copy">
+          <div class="section-tag">{{ cg.row4_tag | default: "Push Notifications" }}</div>
+          <h2 class="section-title">{{ cg.row4_title | default: "Changes reach players without a group chat scroll" }}</h2>
+          <p>{{ cg.row4_body | default: "Move the start time, change the location or call a session off, and players get a push notification about the update." }}</p>
+          <ul class="feature-list">
+            <li>{{ cg.row4_li1 | default: "Notifications for new, updated and cancelled sessions" }}</li>
+            <li>{{ cg.row4_li2 | default: "Confirmation reminders when you switch them on" }}</li>
+            <li>{{ cg.row4_li3 | default: "Optional event and activity chat for everything else" }}</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="uc-row">
+        <div class="uc-row__copy">
+          <div class="section-tag">{{ cg.row5_tag | default: "Results &amp; History" }}</div>
+          <h2 class="section-title">{{ cg.row5_title | default: "Settle who's really on top" }}</h2>
+          <p>{{ cg.row5_body | default: "Activity admins record the scores, and each player builds up a match history with head-to-head and teammate records." }}</p>
+          <ul class="feature-list">
+            <li>{{ cg.row5_li1 | default: "Results for 20+ sports" }}</li>
+            <li>{{ cg.row5_li2 | default: "Win rate, streaks and your last 5 results" }}</li>
+            <li>{{ cg.row5_li3 | default: "Your record against, and alongside, each player" }}</li>
+          </ul>
+        </div>
+        <div class="uc-row__visual uc-row__visual--wide">
+          <img src="/assets/screenshots/{{ _shots }}/casual-sports-group/06.webp" alt="{{ cg.alt6 | default: "Sports HQ match results for a session" }}" loading="lazy" onerror="var r=this.closest('.uc-row');r.classList.add('uc-row--no-visual');this.parentNode.remove()">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── FAQ ── -->
+  <section class="uc-faq" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">{{ cg.faq_tag | default: "Common Questions" }}</div>
+        <h2 class="section-title">{{ cg.faq_title | default: "Questions about running a casual group" }}</h2>
+      </div>
+      <div class="uc-faq__list">
+        <details class="uc-faq__item">
+          <summary>{{ _f1q }}</summary>
+          <p>{{ _f1a }}</p>
+        </details>
+        <details class="uc-faq__item">
+          <summary>{{ _f2q }}</summary>
+          <p>{{ _f2a }}</p>
+        </details>
+        <details class="uc-faq__item">
+          <summary>{{ _f3q }}</summary>
+          <p>{{ _f3a }}</p>
+        </details>
+        <details class="uc-faq__item">
+          <summary>{{ _f4q }}</summary>
+          <p>{{ _f4a }}</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── RELATED USE CASES ── -->
+  <section class="uc-related">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">{{ _loc.uc_related_tag | default: "More Use Cases" }}</div>
+        <h2 class="section-title">{{ _loc.uc_related_title | default: "Running a different kind of community?" }}</h2>
+      </div>
+      <div class="uc-related__grid">
+        <a href="{{ _base }}track-rivalries/" class="uc-card">
+          <div class="uc-card__icon">🏆</div>
+          <h3>{{ _loc.uc_card_track_rivalries_title | default: "Track Rivalries" }}</h3>
+          <p>{{ _loc.uc_card_track_rivalries_desc | default: "Record scores, keep head-to-head records and claim the bragging rights." }}</p>
+          <span class="uc-card__link">{{ _loc.uc_read_case | default: "Read the use case →" }}</span>
+        </a>
+        <a href="{{ _base }}fill-the-last-spot/" class="uc-card">
+          <div class="uc-card__icon">🔔</div>
+          <h3>{{ _loc.uc_card_fill_the_last_spot_title | default: "Fill Every Spot" }}</h3>
+          <p>{{ _loc.uc_card_fill_the_last_spot_desc | default: "Need-one-more alerts, reminders and waitlists to help your game reach its numbers." }}</p>
+          <span class="uc-card__link">{{ _loc.uc_read_case | default: "Read the use case →" }}</span>
+        </a>
+        <a href="{{ _base }}social-sports-group/" class="uc-card">
+          <div class="uc-card__icon">👥</div>
+          <h3>{{ _loc.uc_card_social_sports_group_title | default: "Large Social Sports Groups" }}</h3>
+          <p>{{ _loc.uc_card_social_sports_group_desc | default: "Public or private membership, shareable links, and waitlists for big recurring social groups." }}</p>
+          <span class="uc-card__link">{{ _loc.uc_read_case | default: "Read the use case →" }}</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  {%- assign _dl_headline = cg.download_headline | default: 'Keep the casual game <span class="download__accent">going every week.</span>' -%}
+  {%- assign _dl_sub = cg.download_sub | default: "Download Sports HQ for free and make organizing your group easier." -%}
+  {% include sections/download.html headline=_dl_headline sub=_dl_sub %}
+
+  <!-- ── Structured data ── -->
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":{{ _home_label | jsonify }},"item":{{ site.url | append: _home | jsonify }}},
+    {"@type":"ListItem","position":2,"name":{{ _uc_label | jsonify }},"item":{{ site.url | append: _base | jsonify }}},
+    {"@type":"ListItem","position":3,"name":{{ _crumb | jsonify }},"item":{{ site.url | append: page.url | jsonify }}}
+  ]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":{{ _f1q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ _f1a | jsonify }}}},
+    {"@type":"Question","name":{{ _f2q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ _f2a | jsonify }}}},
+    {"@type":"Question","name":{{ _f3q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ _f3a | jsonify }}}},
+    {"@type":"Question","name":{{ _f4q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ _f4a | jsonify }}}}
+  ]}
+  </script>
