@@ -1,5 +1,4 @@
 # All 24 non-default locale pages (en-US is served at the root /)
-# screenshot_count: how many 01.png … N.png files exist in assets/screenshots/[id]/
 
 - id: ar
   hreflang: ar
@@ -8,7 +7,6 @@
   dir: rtl
   name: العربية
   flag: "🌐"
-  screenshot_count: 4
   title: "Sports HQ: اعثر على مباريات وفرق جري قريبة منك"
   description: "اعثر على مباريات وأندية جري وفرق قريبة منك: كرة القدم والسلة والبادل والبيكلبول والجري وأكثر من 60 رياضة. املأ كل مكان. العب بأمان أكبر. مجاني على iOS وAndroid."
   keywords: "رياضة, إيجاد لعبة, شريك رياضي, فريق, تطبيق رياضي, بالقرب مني"
@@ -223,7 +221,6 @@
   dir: ltr
   name: Deutsch
   flag: "🇩🇪"
-  screenshot_count: 4
   title: "Sports HQ: Pickup-Spiele, Lauftreffs & Teams in deiner Nähe"
   description: "Finde Spiele, Lauftreffs und Teams in deiner Nähe: Fußball, Padel, Basketball, Pickleball, Laufen und 60+ Sportarten. Team voll. Sicherer spielen. Gratis."
   keywords: "Sport, Spiel finden, Sportpartner, Mannschaft, Sport App, in der Nähe, Pickup Sport"
@@ -438,7 +435,6 @@
   dir: ltr
   name: Ελληνικά
   flag: "🇬🇷"
-  screenshot_count: 4
   title: "Sports HQ: Παιχνίδια, ομάδες και running clubs κοντά σου"
   description: "Βρες παιχνίδια, ομάδες και running clubs κοντά σου: ποδόσφαιρο, μπάσκετ, πάντελ, βόλεϊ, τρέξιμο και 60+ αθλήματα. Γέμισε θέσεις. Δωρεάν σε iOS και Android."
   keywords: "άθλημα, εύρεση παιχνιδιού, αθλητικός εταίρος, ομάδα, αθλητική εφαρμογή, κοντά μου"
@@ -653,7 +649,6 @@
   dir: ltr
   name: English (AU)
   flag: "🇦🇺"
-  screenshot_count: 4
   title: "Sports HQ Australia: Find Pickup Games, Run Clubs & Teams Near You"
   description: "Find pickup games, run clubs and teams near you in Australia: soccer, pickleball, padel, cricket and 60+ sports. Fill every spot. Free on iOS and Android."
   keywords: "find pickup game near me, sports community app, find sports partner, join sports team, Australia, local sport, pickup basketball, pickup soccer"
@@ -683,7 +678,6 @@
   dir: ltr
   name: English (CA)
   flag: "🇨🇦"
-  screenshot_count: 4
   title: "Sports HQ Canada: Find Pickup Games, Run Clubs & Teams Near You"
   description: "Find pickup games, run clubs and teams near you in Canada: hockey, soccer, pickleball, basketball and 60+ sports. Fill every spot. Free on iOS and Android."
   keywords: "find pickup game near me, sports community app, find sports partner, join sports team, Canada, local sport, pickup basketball, pickup soccer"
@@ -713,7 +707,6 @@
   dir: ltr
   name: English (UK)
   flag: "🇬🇧"
-  screenshot_count: 4
   title: "Sports HQ UK: Find Pickup Games, Run Clubs & Teams Near You"
   description: "Find pickup games, run clubs and teams near you in the UK: five-a-side, netball, padel, pickleball and 60+ sports. Fill every spot. Free on iOS and Android."
   keywords: "find pickup game near me, sports community app, find sports partner, join sports team, UK, local sport, five-a-side, pickup football, pickup basketball"
@@ -743,7 +736,6 @@
   dir: ltr
   name: English (IN)
   flag: "🇮🇳"
-  screenshot_count: 4
   title: "Sports HQ India: Find Pickup Games, Run Clubs & Teams Near You"
   description: "Find pickup games, run clubs and teams near you in India: cricket, badminton, football, pickleball, padel and 60+ sports. Free on iOS and Android."
   keywords: "find sports near me, sports community app, find sports partner, join sports team, India, cricket, badminton, pickup sport app"
@@ -773,7 +765,6 @@
   dir: ltr
   name: English (SG)
   flag: "🇸🇬"
-  screenshot_count: 4
   title: "Sports HQ Singapore: Find Pickup Games, Run Clubs & Teams Near You"
   description: "Find pickup games, run clubs and teams near you in Singapore: badminton, football, pickleball, padel, running and 60+ sports. Free on iOS and Android."
   keywords: "find sports near me, sports app Singapore, find sports partner, join sports team, Singapore, pickup sport, badminton, basketball"
@@ -803,7 +794,6 @@
   dir: ltr
   name: Español
   flag: "🇪🇸"
-  screenshot_count: 4
   title: "Sports HQ: Encuentra partidos, clubes de running y equipos"
   description: "Encuentra partidos, clubes de running y equipos cerca: fútbol, pádel, pickleball y 60+ deportes. Cubre huecos. Juega seguro. Gratis en iOS y Android."
   keywords: "deporte, encontrar juego cerca de mí, compañero deportivo, equipo, aplicación deportiva, juego improvisado, deporte cerca"
@@ -1018,7 +1008,6 @@
   dir: ltr
   name: Español (Latinoamérica)
   flag: "🌎"
-  screenshot_count: 4
   title: "Sports HQ: Encuentra partidos, clubes de running y equipos"
   description: "Encuentra partidos, clubes de running y equipos cerca: fútbol, pádel, baloncesto, pickleball y 60+ deportes. Llena cada lugar. Juega seguro. Gratis."
   keywords: "deporte, encontrar juego cerca de mí, compañero deportivo, equipo, app deportiva, juego improvisado, América Latina"
@@ -1233,7 +1222,6 @@
   dir: ltr
   name: Español (México)
   flag: "🇲🇽"
-  screenshot_count: 4
   title: "Sports HQ: Encuentra partidos, clubes de running y equipos"
   description: "Encuentra partidos, clubes de running y equipos cerca: fútbol, pádel, baloncesto, pickleball y 60+ deportes. Llena cada lugar. Juega seguro. Gratis."
   keywords: "deporte, encontrar juego cerca de mí, compañero deportivo, equipo, app deportiva, juego improvisado, México"
@@ -1448,7 +1436,6 @@
   dir: ltr
   name: Français
   flag: "🇫🇷"
-  screenshot_count: 4
   title: "Sports HQ : trouvez matchs, clubs de running et équipes"
   description: "Trouvez matchs, clubs de running et équipes près de vous : foot, basket, padel, pickleball et 60+ sports. Complétez l'équipe. Gratuit sur iOS et Android."
   keywords: "sport, trouver un match, partenaire sportif, équipe, application sport, près de moi, sport improvisé"
@@ -1663,7 +1650,6 @@
   dir: ltr
   name: हिन्दी
   flag: "🇮🇳"
-  screenshot_count: 4
   title: "Sports HQ: अपने पास गेम, रनिंग क्लब और टीम खोजें"
   description: "अपने पास क्रिकेट, फुटबॉल, बैडमिंटन, पिकलबॉल, पैडल और रनिंग के गेम, क्लब और टीमें खोजें। हर जगह भरें। सुरक्षित खेलें। iOS और Android पर मुफ़्त।"
   keywords: "खेल, गेम खोजें, खेल साथी, टीम, स्पोर्ट्स ऐप, पास में, पिकअप गेम"
@@ -1878,7 +1864,6 @@
   dir: ltr
   name: Indonesia
   flag: "🇮🇩"
-  screenshot_count: 4
   title: "Sports HQ: Cari Mabar, Komunitas Lari & Tim di Dekatmu"
   description: "Cari mabar, komunitas lari, dan tim di dekatmu: futsal, sepak bola, basket, badminton, padel, lari, dan 60+ olahraga. Isi tiap slot. Gratis di iOS dan Android."
   keywords: "olahraga, cari pertandingan, mitra olahraga, tim, aplikasi olahraga, dekat sini, pickup game"
@@ -2093,7 +2078,6 @@
   dir: ltr
   name: Italiano
   flag: "🇮🇹"
-  screenshot_count: 4
   title: "Sports HQ: trova partite, running club e squadre vicino a te"
   description: "Trova partite, running club e squadre vicino a te: calcio, basket, padel, pickleball, corsa e oltre 60 sport. Squadra completa. Gratis su iOS e Android."
   keywords: "sport, trovare gioco vicino a me, compagno sportivo, squadra, app sportiva, partita improvvisata"
@@ -2308,7 +2292,6 @@
   dir: ltr
   name: 日本語
   flag: "🇯🇵"
-  screenshot_count: 4
   title: "Sports HQ：近くの試合・ランクラブ・チーム探し"
   description: "近くの試合、ランクラブ、チームが見つかる。フットサル、サッカー、ピックルボール、パデルなど60以上。空きを埋めて、より安全に遊ぶ。iOS/Android無料。"
   keywords: "スポーツ, ゲーム探し, スポーツパートナー, チーム, スポーツアプリ, 近く, ピックアップ"
@@ -2523,7 +2506,6 @@
   dir: ltr
   name: 한국어
   flag: "🇰🇷"
-  screenshot_count: 4
   title: "Sports HQ: 내 주변 경기·러닝크루·팀 찾기"
   description: "내 주변 풋살·축구·농구·피클볼 경기와 러닝크루, 팀 찾기. 60가지 이상 스포츠. 빈자리를 채우고 안전하게. iOS·Android 무료."
   keywords: "스포츠, 게임 찾기, 스포츠 파트너, 팀, 스포츠 앱, 근처, 픽업 게임"
@@ -2738,7 +2720,6 @@
   dir: ltr
   name: Nederlands
   flag: "🇳🇱"
-  screenshot_count: 4
   title: "Sports HQ: wedstrijden, runclubs en teams bij jou in de buurt"
   description: "Vind wedstrijden, runclubs en teams: voetbal, basketbal, padel, pickleball, volleybal, hardlopen en 60+ sporten. Vul elk plekje. Gratis op iOS en Android."
   keywords: "sport, spel vinden bij mij in de buurt, sportpartner, team, sport app, pickup sport"
@@ -2953,7 +2934,6 @@
   dir: ltr
   name: Português (BR)
   flag: "🇧🇷"
-  screenshot_count: 4
   title: "Sports HQ: rachas, grupos de corrida e times perto de você"
   description: "Ache rachas, grupos de corrida e times perto de você: futebol, futsal, basquete, vôlei, padel e 60+ esportes. Complete o time. Grátis no iOS e Android."
   keywords: "esporte, encontrar jogo perto de mim, parceiro esportivo, time, aplicativo esportivo, pelada, futebol, basquete"
@@ -3168,7 +3148,6 @@
   dir: ltr
   name: Português (PT)
   flag: "🇵🇹"
-  screenshot_count: 4
   title: "Sports HQ: jogos, clubes de corrida e equipas perto de ti"
   description: "Encontra jogos, clubes de corrida e equipas perto de ti: futebol, futsal, basquetebol, voleibol, padel e 60+ desportos. Preenche vagas. Grátis no iOS e Android."
   keywords: "desporto, encontrar jogo perto de mim, parceiro desportivo, equipa, aplicação desportiva, futebol de rua"
@@ -3383,7 +3362,6 @@
   dir: ltr
   name: Русский
   flag: "🇷🇺"
-  screenshot_count: 4
   title: "Sports HQ: игры, беговые клубы и команды рядом с вами"
   description: "Находите игры, беговые клубы и команды рядом: футбол, баскетбол, волейбол, падел и 60+ видов спорта. Закрой состав. Играй безопасно. Бесплатно на iOS и Android."
   keywords: "спорт, найти игру рядом, спортивный партнёр, команда, спортивное приложение, пикап игра"
@@ -3598,7 +3576,6 @@
   dir: ltr
   name: Svenska
   flag: "🇸🇪"
-  screenshot_count: 4
   title: "Sports HQ: hitta matcher, löpargrupper och lag nära dig"
   description: "Hitta matcher, löpargrupper och lag nära dig: fotboll, padel, basket, pickleball och 60+ sporter. Fyll laget. Spela tryggare. Gratis på iOS och Android."
   keywords: "sport, hitta spel nära mig, sportpartner, lag, sportapp, pickup sport"
@@ -3813,7 +3790,6 @@
   dir: ltr
   name: 繁體中文 (HK)
   flag: "🇭🇰"
-  screenshot_count: 4
   title: "Sports HQ：附近約球、跑團與球隊"
   description: "找附近的比賽、跑團和球隊：足球、籃球、羽球、匹克球、跑步等60+項運動。補齊人數，更安全地運動。iOS與Android免費。"
   keywords: "運動, 尋找遊戲, 運動夥伴, 隊伍, 運動應用程式, 附近, 即興比賽"
@@ -4028,7 +4004,6 @@
   dir: ltr
   name: 繁體中文 (TW)
   flag: "🇹🇼"
-  screenshot_count: 4
   title: "Sports HQ：附近約球、跑團與球隊"
   description: "找附近的比賽、跑團和球隊：足球、籃球、羽球、匹克球、跑步等60+項運動。補齊人數，更安全地運動。iOS與Android免費。"
   keywords: "運動, 找遊戲, 運動夥伴, 隊伍, 運動App, 附近, 即興運動"
@@ -4243,7 +4218,6 @@
   dir: ltr
   name: 简体中文
   flag: "🇨🇳"
-  screenshot_count: 4
   title: "Sports HQ：附近约球、跑团与球队"
   description: "附近找比赛、跑团和球队：足球、篮球、羽毛球、匹克球、跑步等60+项运动。补齐人数，更安全地运动。iOS和Android免费。"
   keywords: "运动, 寻找游戏, 运动伙伴, 团队, 运动应用, 附近, 即兴运动"
