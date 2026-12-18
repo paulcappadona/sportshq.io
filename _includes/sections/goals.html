@@ -1,0 +1,53 @@
+{%- if page.locale_id -%}{%- assign _loc = site.data.locales | where: "id", page.locale_id | first -%}{%- endif -%}
+{%- if page.locale_id -%}{%- assign _uc = "/" | append: page.locale_id | append: "/use-cases/" -%}{%- else -%}{%- assign _uc = "/use-cases/" -%}{%- endif -%}
+  <!-- ── GOALS: "What do you want to do?" ── -->
+  <section class="goals" id="goals">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">{{ _loc.goals_tag | default: "Start Here" }}</div>
+        <h2 class="section-title">{{ _loc.goals_title | default: 'What do you want to <em class="features__title-accent">do?</em>' }}</h2>
+        <p class="section-sub">{{ _loc.goals_sub | default: "Pick your goal and see exactly how Sports HQ helps." }}</p>
+      </div>
+
+      <div class="goals__grid">
+        <a href="{{ _uc }}fill-the-last-spot/" class="goal-card">
+          <span class="goal-card__icon" aria-hidden="true">🔔</span>
+          <h3>{{ _loc.uc_card_fill_the_last_spot_title | default: "Fill Every Spot" }}</h3>
+          <p>{{ _loc.uc_card_fill_the_last_spot_desc | default: "Need-one-more alerts, reminders and waitlists to help your game reach its numbers." }}</p>
+          <span class="goal-card__link">{{ _loc.uc_read_case | default: "Read the use case →" }}</span>
+        </a>
+        <a href="{{ _uc }}track-rivalries/" class="goal-card">
+          <span class="goal-card__icon" aria-hidden="true">🏆</span>
+          <h3>{{ _loc.uc_card_track_rivalries_title | default: "Track Rivalries" }}</h3>
+          <p>{{ _loc.uc_card_track_rivalries_desc | default: "Record scores, keep head-to-head records and claim the bragging rights." }}</p>
+          <span class="goal-card__link">{{ _loc.uc_read_case | default: "Read the use case →" }}</span>
+        </a>
+        <a href="{{ _uc }}safe-group-runs/" class="goal-card">
+          <span class="goal-card__icon" aria-hidden="true">🛡️</span>
+          <h3>{{ _loc.uc_card_safe_group_runs_title | default: "Safer Group Runs" }}</h3>
+          <p>{{ _loc.uc_card_safe_group_runs_desc | default: "Build a trusted running circle and see who's confirmed before you head out." }}</p>
+          <span class="goal-card__link">{{ _loc.uc_read_case | default: "Read the use case →" }}</span>
+        </a>
+        <a href="{{ _uc }}casual-sports-group/" class="goal-card">
+          <span class="goal-card__icon" aria-hidden="true">🤝</span>
+          <h3>{{ _loc.uc_card_casual_sports_group_title | default: "Casual Sports Groups" }}</h3>
+          <p>{{ _loc.uc_card_casual_sports_group_desc | default: "Recurring sessions, one-tap attendance and waitlists for groups where who plays changes weekly." }}</p>
+          <span class="goal-card__link">{{ _loc.uc_read_case | default: "Read the use case →" }}</span>
+        </a>
+        <a href="{{ _uc }}youth-sports/" class="goal-card">
+          <span class="goal-card__icon" aria-hidden="true">🧒</span>
+          <h3>{{ _loc.uc_card_youth_sports_title | default: "Youth &amp; Junior Sports" }}</h3>
+          <p>{{ _loc.uc_card_youth_sports_desc | default: "Parent-managed junior profiles, private teams and family-friendly attendance." }}</p>
+          <span class="goal-card__link">{{ _loc.uc_read_case | default: "Read the use case →" }}</span>
+        </a>
+        <a href="{{ _uc }}venue-owners/" class="goal-card">
+          <span class="goal-card__icon" aria-hidden="true">🏟️</span>
+          <h3>{{ _loc.uc_card_venue_owners_title | default: "Venue &amp; Facility Owners" }}</h3>
+          <p>{{ _loc.uc_card_venue_owners_desc | default: "Build a community of patrons around your facility with QR registration and venue discovery." }}</p>
+          <span class="goal-card__link">{{ _loc.uc_read_case | default: "Read the use case →" }}</span>
+        </a>
+      </div>
+
+      <p class="goals__all"><a href="{{ _uc }}" class="btn btn--navy">{{ _loc.goals_see_all | default: "See all use cases →" }}</a></p>
+    </div>
+  </section>
