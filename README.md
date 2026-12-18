@@ -37,6 +37,13 @@ Uses the official `ruby:3.3` image, which supports Apple Silicon (arm64) nativel
 ```bash
 docker-compose up
 ```
+If running from a worktree use
+
+```bash
+GIT_COMMON_DIR=$(git rev-parse --path-format=absolute --git-common-dir) \
+WORKTREE_DIR=$(pwd) \
+docker compose up
+```
 
 The site will be available at **http://localhost:8800** with live reload on file changes. Stop with `Ctrl+C`, then `docker-compose down`.
 

@@ -8,10 +8,11 @@
           <h2 class="section-title">{{ _loc.features_headline | default: 'Engineered for<br /><em class="features__title-accent">Excellence.</em>' }}</h2>
           <p class="section-sub" style="margin:0">{{ _loc.features_sub | default: "Our features are built to bridge the gap between amateur play and professional organization." }}</p>
         </div>
-        <div class="features__counter">01–09</div>
+        <div class="features__counter">01–11</div>
       </div>
 
       {%- assign _shots_home = page.locale_id | default: "en-US" -%}
+      {%- if page.locale_id -%}{%- assign _uc_base = "/" | append: page.locale_id | append: "/use-cases/" -%}{%- else -%}{%- assign _uc_base = "/use-cases/" -%}{%- endif -%}
       <div class="features__bento">
 
         <!-- Card 1: Discovery -->
@@ -49,6 +50,84 @@
             <li>{{ _loc.feature_2_li_3 | default: "Confirm / decline attendance" }}</li>
             <li>{{ _loc.feature_2_li_4 | default: "Team color assignments" }}</li>
           </ul>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="bento-card bento-card--4 bento-card--events">
+          <div class="feature-icon feature-icon--navy">
+            <span class="material-symbols-outlined">group_add</span>
+          </div>
+          <h3>{{ _loc.feature_8_title | default: "Fill Every Spot" }}</h3>
+          <p>{{ _loc.feature_8_body | default: "Smart activity alerts help games reach their numbers, even at the last minute." }}</p>
+          <ul class="feature-list">
+            <li>{{ _loc.feature_8_li_1 | default: "Need-one-more &amp; replacement alerts" }}</li>
+            <li>{{ _loc.feature_8_li_2 | default: "Reminders for members who haven't replied" }}</li>
+            <li>{{ _loc.feature_8_li_3 | default: "Reach nearby players matching sport, level &amp; availability" }}</li>
+          </ul>
+          <img class="bento-card__shot" src="/assets/screenshots/{{ _shots_home }}/home/07.webp" alt="{{ _loc.feature_8_alt | default: "Sports HQ activity alerts settings for need-one-more-player alerts and reminders" }}" width="340" height="512" loading="lazy" onerror="this.remove()">
+        </div>
+
+        <!-- Card 7 -->
+        <div class="bento-card bento-card--4 bento-card--dark">
+          <div class="feature-icon feature-icon--lime-on-dark">
+            <span class="material-symbols-outlined">verified</span>
+          </div>
+          <h3>{{ _loc.feature_7_title | default: "Play With People You Can Count On" }}</h3>
+          <p>{{ _loc.feature_7_body | default: "Rate teammates after each game and see who actually shows up. Reliability, punctuality and friendliness build into every player's profile." }}</p>
+          <ul class="feature-list">
+            <li>{{ _loc.feature_7_li_1 | default: "Rate punctuality, friendliness &amp; skill level" }}</li>
+            <li>{{ _loc.feature_7_li_2 | default: "Attended / no-show tracking" }}</li>
+            <li>{{ _loc.feature_7_li_3 | default: "Reliability summaries on profiles" }}</li>
+          </ul>
+          <img class="bento-card__shot" src="/assets/screenshots/{{ _shots_home }}/home/06.webp" alt="{{ _loc.feature_7_alt | default: "Sports HQ player profile with a reliability summary" }}" width="340" height="512" loading="lazy" onerror="this.remove()">
+        </div>
+
+        <!-- Card 10: Matchup history -->
+        <div class="bento-card bento-card--4 bento-card--notif">
+          <div class="feature-icon feature-icon--lime">
+            <span class="material-symbols-outlined">emoji_events</span>
+          </div>
+          <h3>{{ _loc.feature_10_title | default: "Head-to-Head Bragging Rights" }}</h3>
+          <p>{{ _loc.feature_10_body | default: "Record scores after every match and see exactly where you stand against each opponent. Settle the debate for good." }}</p>
+          <ul class="feature-list">
+            <li>{{ _loc.feature_10_li_1 | default: "Scores &amp; results in 20+ sports" }}</li>
+            <li>{{ _loc.feature_10_li_2 | default: "Head-to-head record against friends" }}</li>
+            <li>{{ _loc.feature_10_li_3 | default: "Match history and win rate on your profile" }}</li>
+          </ul>
+          <a class="bento-card__link" href="{{ _uc_base }}track-rivalries/">{{ _loc.feature_10_link | default: "See how rivalries work →" }}</a>
+          <img class="bento-card__shot" src="/assets/screenshots/{{ _shots_home }}/home/08.webp" alt="{{ _loc.feature_10_alt | default: "Sports HQ head-to-head record against one opponent" }}" width="340" height="512" loading="lazy" onerror="this.remove()">
+        </div>
+
+        <!-- Card 6: Safety -->
+        <div class="bento-card bento-card--6 bento-card--lime">
+          <div class="feature-icon feature-icon--navy">
+            <span class="material-symbols-outlined">shield</span>
+          </div>
+          <h3>{{ _loc.feature_6_title | default: "Safe &amp; Family Friendly" }}</h3>
+          <p>{{ _loc.feature_6_body | default: "Guardian accounts let parents manage minor profiles with full visibility and control, with age and gender filters on every event." }}</p>
+          <ul class="feature-list">
+            <li>{{ _loc.feature_6_li_1 | default: "Parent / guardian accounts" }}</li>
+            <li>{{ _loc.feature_6_li_2 | default: "Minor profile controls" }}</li>
+            <li>{{ _loc.feature_6_li_3 | default: "Age &amp; gender filters on all events" }}</li>
+          </ul>
+          <img class="bento-card__shot" src="/assets/screenshots/{{ _shots_home }}/home/10.webp" alt="" width="340" height="512" loading="lazy" onerror="this.remove()">
+        </div>
+
+        <!-- Card 11: Safety contacts & live location -->
+        <div class="bento-card bento-card--6 bento-card--dark">
+          <div class="feature-icon feature-icon--lime-on-dark">
+            <span class="material-symbols-outlined">share_location</span>
+          </div>
+          <div class="card-label">{{ _loc.feature_11_label | default: "Safety" }}</div>
+          <h3>{{ _loc.feature_11_title | default: "Share Your Run With People You Trust" }}</h3>
+          <p>{{ _loc.feature_11_body | default: "Choose who can follow your live location during an activity: its confirmed participants, or safety contacts who've accepted your request. It isn't an emergency service." }}</p>
+          <ul class="feature-list">
+            <li>{{ _loc.feature_11_li_1 | default: "Safety contacts you choose and who accept" }}</li>
+            <li>{{ _loc.feature_11_li_2 | default: "Only around the activity, from an hour before until it ends" }}</li>
+            <li>{{ _loc.feature_11_li_3 | default: "Stop sharing whenever you like" }}</li>
+          </ul>
+          <a class="bento-card__link" href="{{ _uc_base }}safe-group-runs/">{{ _loc.feature_11_link | default: "See safer group runs →" }}</a>
+          <img class="bento-card__shot" src="/assets/screenshots/{{ _shots_home }}/home/09.webp" alt="{{ _loc.feature_11_alt | default: "Sports HQ live location sharing sheet with safety contacts" }}" width="340" height="512" loading="lazy" onerror="this.remove()">
         </div>
 
         <!-- Card 3: Network -->
@@ -95,53 +174,8 @@
           </ul>
         </div>
 
-        <!-- Card 6: Safety -->
-        <div class="bento-card bento-card--6 bento-card--lime">
-          <div class="feature-icon feature-icon--navy">
-            <span class="material-symbols-outlined">shield</span>
-          </div>
-          <h3>{{ _loc.feature_6_title | default: "Safe &amp; Family Friendly" }}</h3>
-          <p>{{ _loc.feature_6_body | default: "Guardian accounts let parents manage minor profiles with full visibility and control. Safety contacts and live location sharing keep trusted people in the loop during activities." }}</p>
-          <ul class="feature-list">
-            <li>{{ _loc.feature_6_li_1 | default: "Parent / guardian accounts" }}</li>
-            <li>{{ _loc.feature_6_li_2 | default: "Minor profile controls" }}</li>
-            <li>{{ _loc.feature_6_li_3 | default: "Age &amp; gender filters on all events" }}</li>
-            <li>{{ _loc.feature_6_li_4 | default: "Safety contacts &amp; live location sharing" }}</li>
-          </ul>
-        </div>
-
-        <!-- Card 7 -->
-        <div class="bento-card bento-card--4 bento-card--dark">
-          <div class="feature-icon feature-icon--lime-on-dark">
-            <span class="material-symbols-outlined">verified</span>
-          </div>
-          <h3>{{ _loc.feature_7_title | default: "Play With People You Can Count On" }}</h3>
-          <p>{{ _loc.feature_7_body | default: "Rate teammates after each game and see who actually shows up. Reliability, punctuality and friendliness build into every player's profile." }}</p>
-          <ul class="feature-list">
-            <li>{{ _loc.feature_7_li_1 | default: "Rate punctuality, friendliness &amp; skill level" }}</li>
-            <li>{{ _loc.feature_7_li_2 | default: "Attended / no-show tracking" }}</li>
-            <li>{{ _loc.feature_7_li_3 | default: "Reliability summaries on profiles" }}</li>
-          </ul>
-          <img class="bento-card__shot" src="/assets/screenshots/{{ _shots_home }}/home/06.webp" alt="{{ _loc.feature_7_alt | default: "Sports HQ player profile with a reliability summary" }}" width="340" height="512" loading="lazy" onerror="this.remove()">
-        </div>
-
-        <!-- Card 8 -->
-        <div class="bento-card bento-card--4 bento-card--events">
-          <div class="feature-icon feature-icon--navy">
-            <span class="material-symbols-outlined">group_add</span>
-          </div>
-          <h3>{{ _loc.feature_8_title | default: "Fill Every Spot" }}</h3>
-          <p>{{ _loc.feature_8_body | default: "Smart activity alerts help games reach their numbers, even at the last minute." }}</p>
-          <ul class="feature-list">
-            <li>{{ _loc.feature_8_li_1 | default: "Need-one-more &amp; replacement alerts" }}</li>
-            <li>{{ _loc.feature_8_li_2 | default: "Reminders for members who haven't replied" }}</li>
-            <li>{{ _loc.feature_8_li_3 | default: "Reach nearby players matching sport, level &amp; availability" }}</li>
-          </ul>
-          <img class="bento-card__shot" src="/assets/screenshots/{{ _shots_home }}/home/07.webp" alt="{{ _loc.feature_8_alt | default: "Sports HQ activity alerts settings for need-one-more-player alerts and reminders" }}" width="340" height="512" loading="lazy" onerror="this.remove()">
-        </div>
-
         <!-- Card 9 -->
-        <div class="bento-card bento-card--4 bento-card--notif">
+        <div class="bento-card bento-card--6 bento-card--notif">
           <div class="feature-icon feature-icon--lime">
             <span class="material-symbols-outlined">forum</span>
           </div>
